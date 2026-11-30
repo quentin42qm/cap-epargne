@@ -2,7 +2,9 @@
 
 Application de budget et d'épargne (un seul fichier HTML, aucune installation).
 
-- **Ouvrir** : `cap-epargne/index.html` dans un navigateur (PC ou téléphone).
+- **Adresse** : https://quentin42qm.github.io/Immobilier-/cap-epargne/ (GitHub Pages, branche `main`)
+- **Installer sur le téléphone** : ouvrir l'adresse, puis « Ajouter à l'écran d'accueil ».
+- **Modifier** : éditer `app.html`, puis lancer `./build.sh` pour régénérer `index.html`.
 - **Données** : stockées uniquement dans le navigateur (localStorage). Onglet *Sauvegarde* pour exporter / importer.
 
 ## Fonctions
